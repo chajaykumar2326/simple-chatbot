@@ -14,7 +14,7 @@ A command-line AI chatbot with conversation memory, built with Python and Ollama
 5. Terminal version: run `python chatbot.py`
 
 ## Screenshot
-![Chatbot screenshot](screenshot.png)
+![Chatbot screenshot](screenshot.png.)
 
 ## How it works
 The program stores every message in a list called `history` and sends the whole list to the model each time, which is how the bot remembers the conversation.
