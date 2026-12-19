@@ -5,7 +5,8 @@ A command-line AI chatbot with conversation memory, built with Python and Ollama
 ## Features
 - Remembers earlier messages in the conversation
 - Runs locally with the llama3.2 model, no API key needed
-
+- Web chat interface with a Clear chat button (Streamlit)
+  
 ## How to run
 1. Install Python and Ollama
 2. Run `ollama pull llama3.2`
